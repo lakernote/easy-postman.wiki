@@ -1,3 +1,7 @@
+# Script API 参考手册
+
+https://github.com/lakernote/EasyPostman/blob/master/docs/SCRIPT_API_REFERENCE_zh.md
+
 # 集合左侧 Tree 交互
 
 ## 🎯 对比表
